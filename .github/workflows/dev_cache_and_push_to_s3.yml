@@ -44,6 +44,8 @@ jobs:
 
       - name: Build for development
         run: npm run build:development
+        env:
+          VITE_GATEWAY_CLIENT_ID: ${{ secrets.VITE_GATEWAY_CLIENT_ID }}
         
       - name: Deploy to Dev s3, Set index headers
         env:
