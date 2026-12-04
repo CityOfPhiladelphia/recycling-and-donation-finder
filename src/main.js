@@ -47,6 +47,8 @@ let $config = {
   gtag: {
     category: 'rf-recycling',
   },
+  // pinboard sends this with its AIS address searches on the gateway
+  gatewayClientId: import.meta.env.VITE_GATEWAY_CLIENT_ID,
   allowPrint: true,
   showBuffers: true,
   resetDataOnGeocode: true,
